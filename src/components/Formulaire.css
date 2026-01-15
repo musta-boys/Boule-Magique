@@ -1,0 +1,22 @@
+.container {
+  background: blue;
+  padding: 20px;
+  border-radius: 9px;
+  margin-left: 9rem;
+}
+input {
+  padding: 16px;
+  margin: 15px;
+  border-radius: 5px;
+  border: none;
+}
+button {
+  margin-left: 3rem;
+}
+h2 {
+  text-align: center;
+}
+.musta {
+  color: rgb(0, 238, 255);
+  text-align: center;
+}
